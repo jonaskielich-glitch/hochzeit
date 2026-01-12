@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rüzgar & Jonas – Hochzeit</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --accent: #7b8f6b;
+  --text: #1a1a1a;
+  --gray: #5f6368;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Inter, sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(circle at top left, rgba(123,143,107,0.35), transparent 55%),
+    radial-gradient(circle at bottom right, rgba(80,100,70,0.45), transparent 60%),
+    linear-gradient(180deg, #3f4f42 0%, #2f3d33 100%);
+}
+
+main {
+  height: 100vh;
+  overflow-y: scroll;
+  scroll-snap-type: y mandatory;
+}
+
+section {
+  height: 100vh;
+  scroll-snap-align: start;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+}
+
+.content {
+  max-width: 780px;
+  background: rgba(255,255,255,0.78);
+  backdrop-filter: blur(10px);
+  padding: 60px 40px;
+  border-radius: 26px;
+  text-align: center;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.25);
+
+  opacity: 0;
+  transform: translateY(40px);
+  transition: 0.8s ease;
+}
+
+section.active .content {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+h1, h2 {
+  font-family: "Playfair Display", serif;
+  font-weight: 500;
+}
+
+h1 {
+  font-size: 3.8rem;
+  margin-bottom: 15px;
+}
+
+h2 {
+  font-size: 2.3rem;
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: var(--gray);
+  margin-bottom: 12px;
+}
+
+a {
+  color: var(--text);
+}
+
+footer {
+  position: fixed;
+  bottom: 18px;
+  width: 100%;
+  text-align: center;
+  font-size: 0.8rem;
+  color: rgba(255,255,255,0.7);
+}
+</style>
+</head>
+
+<body>
+
+<main>
+
+<section>
+  <div class="content">
+    <h1>Rüzgar & Jonas</h1>
+    <p>06. Juni 2026 · Münzenberg</p>
+  </div>
+</section>
+
+<section>
+  <div class="content">
+    <h2>Wir heiraten</h2>
+    <p>
+      Nach 12 Jahren Beziehung haben wir uns nun endlich getraut: Wir heiraten! ∞ 
+Diesen besonderen Moment möchten wir gerne mit euch feiern und laden euch herzlich zu unserer Hochzeit ein.
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="content">
+    <h2>Ablauf</h2>
+    <p>
+      Bitte seid mindestens <strong>15 Minuten vorher</strong> vor Ort.<br>
+      Die Trauung beginnt <strong>pünktlich um 15:00 Uhr</strong>,
+      da im Anschluss eine weitere Trauung stattfindet.
+    </p>
+    <p>
+      Danach Sektempfang mit Häppchen im Kloster Arnsburg.<br>
+      Abendessen gegen <strong>18:30 Uhr</strong>.<br>
+      Ende der Feier spätestens um <strong>03:00 Uhr</strong>.
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="content">
+    <h2>Location & Anreise</h2>
+
+    <p>
+      <strong>Trauung:</strong><br>
+      Burg Münzenberg<br>
+      <a href="https://www.google.com/maps/search/?api=1&query=Burg+M%C3%BCnzenberg" target="_blank">
+        Google Maps (Burg)
+      </a>
+    </p>
+
+    <p>
+      <strong>Parkplatz Trauung:</strong><br>
+      <a href="https://www.google.com/maps/place/Parkplatz,+Hattsteiner+Hof,+35516+M%C3%BCnzenberg/@50.4496892,8.7763208,127m/data=!3m1!1e3!4m14!1m7!3m6!1s0x47bcfb1006823eb1:0xac1d7252b2ba7ea5!2sBurgruine+M%C3%BCnzenberg!8m2!3d50.4512808!4d8.7766218!16s%2Fm%2F0cmbykm!3m5!1s0x47bcfbe0543489d5:0xc198bb89d298ea58!8m2!3d50.4499168!4d8.776636!16s%2Fg%2F11b8vd36zk" target="_blank">
+        Parkplatz Hattsteiner Hof
+      </a><br>
+      Gehzeit zur Burg ca. 10 Minuten
+    </p>
+
+    <p>
+      <strong>Feier:</strong><br>
+      Kloster Arnsburg<br>
+      <a href="https://www.google.com/maps/search/?api=1&query=Kloster+Arnsburg" target="_blank">
+        Google Maps (Kloster)
+      </a>
+    </p>
+
+    <p>
+      <strong>Parken Feier:</strong><br>
+      Parkplätze direkt vor Ort vorhanden
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="content">
+    <h2>Wetter</h2>
+    <p>
+      Die Trauung findet draußen statt.<br>
+      Für eine begrenzte Anzahl an Personen steht für die Trauung ein Zelt bereit.
+    </p>
+    <p>
+      Die Feier findet sowohl drinnen als auch draußen statt.
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="content">
+    <h2>Kinder</h2>
+    <p>
+      Kinder sind herzlich willkommen.<br>
+      Gebt uns bitte bei eurer Rückmeldung Bescheid,
+      mit wie vielen Personen ihr kommt.
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="content">
+    <h2>Rückmeldung</h2>
+    <p>
+      Bitte gebt uns bis spätestens <strong>01. März 2026</strong> Bescheid,
+      ob ihr dabei seid.
+    </p>
+    <p>
+      Rückmeldung entweder persönlich
+      oder per WhatsApp.
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="content">
+    <h2>Kontakt</h2>
+    <p>
+      <strong>Rückfragen:</strong><br>
+      Rüzgar Güzelkücük · 0176 55740666<br>
+      Jonas Kielich · 0177 8563306
+    </p>
+    <p style="margin-top:16px;">
+      <strong>Trauzeugen:</strong><br>
+      Yagmur Güzelkücük · 0173 5941152<br>
+      Etienne Schmalfuß · 0152 54239983
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="content">
+    <h2>Gut zu wissen</h2>
+    <p>
+      <strong>Dresscode:</strong> Schick aber so, dass Ihr euch wohlfühlt<br>
+      <strong>Fotos:</strong> Fotos sind erlaubt, zusätzlich begleitet uns ein Fotograf<br>
+      <strong>Geschenke:</strong> Geld für einen guten Start
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="content">
+    <h2>Übernachtung</h2>
+    <p>
+      <a href="https://landhaus-klosterwald.de/" target="_blank">Landhaus Klosterwald</a><br>
+      <a href="https://burghotelmuenzenberg.de/hotel/" target="_blank">Burghotel Münzenberg</a>
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="content">
+    <h2>Danke</h2>
+    <p>
+      Danke, dass <strong>IHR</strong> diesen Tag mit <strong>UNS</strong> verbringt
+      und ihn so unvergesslich macht!
+    </p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  Rüzgar & Jonas · 06.06.2026
+</footer>
+
+<script>
+const sections = document.querySelectorAll("section");
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) entry.target.classList.add("active");
+  });
+}, { threshold: 0.6 });
+sections.forEach(section => observer.observe(section));
+</script>
+
+</body>
+</html>
